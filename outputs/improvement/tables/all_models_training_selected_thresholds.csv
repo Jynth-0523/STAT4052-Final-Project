@@ -1,0 +1,5 @@
+"model","candidate","threshold"
+"Improved logistic","log_quadratic",0.125
+"Logistic regression","original_fitted_model",0.225
+"KNN","original_fitted_model",0.5
+"Random forest","original_fitted_model",0.2

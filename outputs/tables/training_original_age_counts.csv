@@ -1,0 +1,11 @@
+"age_group","churn","Freq"
+"group_1","no",98
+"group_2","no",700
+"group_3","no",953
+"group_4","no",238
+"group_5","no",135
+"group_1","yes",0
+"group_2","yes",144
+"group_3","yes",189
+"group_4","yes",62
+"group_5","yes",1

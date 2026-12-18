@@ -1,0 +1,21 @@
+variable,role,unit_or_type,definition,handling
+call_failure,Predictor,Count,Number of failed calls,Numeric; standardized for logistic and KNN
+complains,Predictor,Binary,Whether a complaint was recorded; not a complaint count,no / yes factor
+subscription_length,Predictor,Months,Subscription duration,Numeric; standardized for logistic and KNN
+charge_amount,Predictor,Ordinal code,Documented codes 0-9; not a monetary amount,Code 10 marked missing; fitting-partition median imputation; ordinal numeric score
+seconds_of_use,Predictor,Seconds,Total call-use seconds,Numeric; standardized for logistic and KNN
+frequency_of_use,Predictor,Count,Total number of calls,Numeric; standardized for logistic and KNN
+frequency_of_sms,Predictor,Count,Total number of text messages,Numeric; standardized for logistic and KNN
+distinct_called_numbers,Predictor,Count,Number of distinct called numbers,Numeric; standardized for logistic and KNN
+age_group,Original/audit,Ordered group code,Original age groups 1-5,Preserved; used for immutable profile grouping; modeled through age_band
+age_band,Predictor,Category,Original groups 1-2 / 3 / 4-5,Adjacent tail groups pooled after training separation diagnosis
+tariff_plan,Predictor,Category,1=pay as you go; 2=contractual,pay_as_you_go / contractual factor
+status,Predictor,Category,1=active; 2=non-active during predictor window,active / non_active factor; training sensitivity excludes it
+age,Audit only,Recorded age value,"Only five observed values, exactly matching original age groups",Excluded as redundant; do not interpret as finely measured age
+customer_value,Audit only,Unspecified derived scale,Calculated value; source does not provide calculation formula,Excluded from primary models
+churn,Outcome,Binary,"Customer churn at month 12; original 1=yes, 0=no",no / yes factor; yes is positive class
+charge_amount_raw,Audit only,Original code,Original charge code retained including 10,Never used as a predictor
+row_id,Audit only,Row number,Generated original CSV row index; not a customer ID,Never used as a predictor
+profile_group,Split metadata,Group index,Conservative grouping of original customer attributes,Never used as a predictor
+split,Split metadata,train / test,Fixed original 80/20 class-balanced grouped split,Never used as a predictor
+fold,Split metadata,1-5 or missing,Training CV fold; missing for test rows,Never used as a predictor

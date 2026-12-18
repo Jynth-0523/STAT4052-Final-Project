@@ -1,0 +1,4 @@
+"comparison","balanced_accuracy_difference","lower95","upper95"
+"Random forest minus KNN",0.0071905495634309,-0.0288416916591566,0.0412792806124903
+"Random forest minus Logistic regression",0.252525252525252,0.20274900694155,0.301559768788134
+"KNN minus Logistic regression",0.245334702961822,0.194778215326186,0.298010023562425

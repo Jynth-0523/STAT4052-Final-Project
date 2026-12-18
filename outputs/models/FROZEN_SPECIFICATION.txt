@@ -1,0 +1,7 @@
+Training completed. Models and preprocessing frozen before test evaluation.
+K = 1
+mtry = 5
+ntree = 1000
+Classification threshold = 0.5 for all methods.
+Select hyperparameters by mean 5-fold grouped CV balanced accuracy.
+No test data used for EDA, tuning, learning curves, or sensitivity comparisons.

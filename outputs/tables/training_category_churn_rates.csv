@@ -1,0 +1,10 @@
+"variable","level","n","churn","churn_rate"
+"complains","no",2323,231,0.0994403788204907
+"complains","yes",197,165,0.83756345177665
+"age_band","groups_1_2",942,144,0.152866242038217
+"age_band","group_3",1142,189,0.165499124343257
+"age_band","groups_4_5",436,63,0.144495412844037
+"tariff_plan","pay_as_you_go",2331,392,0.168168168168168
+"tariff_plan","contractual",189,4,0.0211640211640212
+"status","active",1900,101,0.0531578947368421
+"status","non_active",620,295,0.475806451612903

@@ -1,0 +1,15 @@
+"variable","missing","unique_values","minimum","maximum","zero_count"
+"call_failure",0,37,0,36,702
+"complains",0,2,0,1,2909
+"subscription_length",0,45,3,47,0
+"charge_amount",0,11,0,10,1768
+"seconds_of_use",0,1756,0,17090,154
+"frequency_of_use",0,242,0,255,154
+"frequency_of_sms",0,405,0,522,603
+"distinct_called_numbers",0,92,0,97,154
+"age_group",0,5,1,5,0
+"tariff_plan",0,2,1,2,0
+"status",0,2,1,2,0
+"age",0,5,15,55,0
+"customer_value",0,2654,0,2165.28,132
+"churn",0,2,0,1,2655

@@ -1,0 +1,5 @@
+"comparison","difference","lower95","upper95"
+"Selected logistic: 0.5 minus Baseline logistic: 0.5",0.0419448724533471,0.0186426451680459,0.0661595882786506
+"Baseline logistic: tuned threshold minus Baseline logistic: 0.5",0.142270159219312,0.113178888955978,0.171312218923647
+"Selected logistic: tuned threshold minus Baseline logistic: tuned threshold",0.00661273754494096,-0.00822236481670894,0.021606139665418
+"Selected logistic: tuned threshold minus Baseline logistic: 0.5",0.148882896764253,0.119668393215295,0.178432890241473

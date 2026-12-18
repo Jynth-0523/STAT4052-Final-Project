@@ -1,0 +1,2 @@
+"candidate","threshold","terms","accuracy","balanced_accuracy","recall","specificity","precision","F1","ROC_AUC","Brier","TP","FP","FN","TN"
+"log_quadratic",0.125,17,0.848809523809524,0.871276322547509,0.904040404040404,0.838512241054614,0.510699001426534,0.652689152233364,0.935050243489509,0.0680399864622177,358,343,38,1781

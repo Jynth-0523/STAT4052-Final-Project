@@ -1,0 +1,14 @@
+{
+  "dataset": "Iranian Churn",
+  "repository": "UCI Machine Learning Repository",
+  "doi": "10.24432/C5JW3Z",
+  "retrieved_date": "2026-12-18",
+  "download_url": "https://archive.ics.uci.edu/static/public/563/iranian+churn+dataset.zip",
+  "license": "CC BY 4.0",
+  "raw_files": {
+    "Customer Churn.csv": {
+      "size_bytes": 131728,
+      "sha256": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1"
+    }
+  }
+}

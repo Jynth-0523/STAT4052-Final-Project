@@ -1,0 +1,12 @@
+"scenario","partition","validation_rows","overlapping_rows","overlapping_profiles"
+"primary","test",630,5,4
+"primary","cv_fold_1",504,0,0
+"primary","cv_fold_2",504,0,0
+"primary","cv_fold_3",504,0,0
+"primary","cv_fold_4",504,0,0
+"primary","cv_fold_5",504,0,0
+"without_status","cv_fold_1",504,0,0
+"without_status","cv_fold_2",504,1,1
+"without_status","cv_fold_3",504,3,3
+"without_status","cv_fold_4",504,2,2
+"without_status","cv_fold_5",504,0,0
